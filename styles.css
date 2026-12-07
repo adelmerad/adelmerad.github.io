@@ -371,3 +371,15 @@ html[dir="rtl"] pre { text-align: left; }
 .post-body table.data td.num { direction: ltr; unicode-bidi: isolate; }
 html[dir="rtl"] .post-body table.data td.num { text-align: right; }
 .post-body .table-wrap { overflow-x: auto; }
+
+/* Key numbers on project cards */
+.metrics {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin-top: auto;
+  background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden;
+}
+.metrics div { background: var(--card); padding: 10px 12px; }
+.metrics dt { font-size: 20px; font-weight: 700; line-height: 1.1; color: var(--accent); }
+.metrics dd { color: var(--muted); font-size: 12.5px; line-height: 1.35; margin-top: 4px; }
+.metrics + .stack { margin-top: 4px; }
+@media (max-width: 420px) { .metrics dt { font-size: 17px; } .metrics div { padding: 9px 10px; } }
+[dir="rtl"] .metrics dt { direction: ltr; text-align: right; }
