@@ -386,3 +386,8 @@ html[dir="rtl"] .post-body table.data td.num { text-align: right; }
 /* Solo / duo / team label next to the project context */
 .tag-meta { display: flex; align-items: center; gap: 10px; }
 .who { font: 500 12px var(--mono); color: var(--accent); padding: 3px 9px; border-radius: 999px; background: color-mix(in srgb, var(--accent) 14%, transparent); }
+/* One-line outcome under each smaller project */
+.list small.result { color: var(--text); opacity: .9; margin-top: 4px; }
+.list small.result::before { content: "→ "; color: var(--accent); }
+[dir="rtl"] .list small.result::before { content: "← "; }
+.list a.result-link { color: var(--accent); font-weight: 500; white-space: nowrap; }
