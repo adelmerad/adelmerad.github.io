@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Three bugs in a 98% accurate spam classifier — Adel Merad</title>
-  <meta name="description" content="My SMS spam detector scored 98% and classified every demo message correctly. A review still found three bugs: predictions skipped the preprocessing, the ROC AUC was computed on labels, and a class balancing step did nothing.">
+  <meta name="description" content="My SMS spam detector scored 98%, yet a review found three bugs: predictions skipped preprocessing, ROC AUC used labels, and class balancing did nothing.">
   <link rel="canonical" href="https://adelmerad.github.io/blog-sms-spam.html">
   <meta property="og:title" content="The demo said spam: three bugs in a 98% accurate classifier">
   <meta property="og:description" content="Training/serving skew, a ROC AUC computed on labels, and a balancing step that changed nothing, in a small scikit-learn project.">

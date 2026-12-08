@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Seven printers out of five: a monitor bug — Adel Merad</title>
-  <meta name="description" content="My printer allocation monitor counted free printers but never recorded who held them. One accepted release later, it had 7 printers in use out of 5. How I found it, how often it happened, and two kinds of starvation.">
+  <meta name="description" content="My printer monitor counted free printers but not who held them, and ended up with 7 printers in use out of 5. How I found it, and two kinds of starvation.">
   <link rel="canonical" href="https://adelmerad.github.io/blog-printer-monitor.html">
   <meta property="og:title" content="Seven printers out of five: the bug in my monitor simulator">
   <meta property="og:description" content="A counter is not ownership: a synchronization monitor that handed out printers twice, and two kinds of starvation.">
