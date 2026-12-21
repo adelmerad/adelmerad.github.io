@@ -391,3 +391,19 @@ html[dir="rtl"] .post-body table.data td.num { text-align: right; }
 .list small.result::before { content: "→ "; color: var(--accent); }
 [dir="rtl"] .list small.result::before { content: "← "; }
 .list a.result-link { color: var(--accent); font-weight: 500; white-space: nowrap; }
+
+/* Hackathons, events & certificates: one small card per certificate */
+.certs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.certs a {
+  display: flex; flex-direction: column; gap: 4px; height: 100%; padding: 16px 18px;
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+  color: var(--text); text-decoration: none; transition: border-color .2s, transform .2s;
+}
+.certs a:hover { border-color: color-mix(in srgb, var(--accent) 60%, var(--line)); transform: translateY(-2px); }
+.certs .cert-when { font-size: 12.5px; color: var(--accent); }
+.certs b { font-size: 16.5px; line-height: 1.3; }
+.certs .cert-role { color: var(--muted); font-size: 14px; }
+.certs .cert-view { margin-top: auto; padding-top: 8px; font-size: 13.5px; font-weight: 500; color: var(--accent); }
+@media (max-width: 960px) { .certs { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 420px) { .certs { gap: 8px; } .certs a { padding: 14px; } .certs b { font-size: 15px; } }
+@media (max-width: 340px) { .certs { grid-template-columns: 1fr; } }
