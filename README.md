@@ -16,7 +16,7 @@ Every text is written three times in the page, each in a `span` with a `lang` at
 
 | File | Role |
 |------|------|
-| `index.html` | Home page: profile, selected work, experience, contact |
+| `index.html` | Home page: profile, selected work, experience, hackathons and events with certificates, contact |
 | `*.html` (cim, presence, hokoki, shopo, sso, leaderboard) | Project case studies |
 | `blog.html`, `blog-*.html` | Blog index and articles |
 | `boot.js` | Applies the language (from `?lang=` or the saved choice) and the theme before paint |
